@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>advanceddjs</title>
+  <style>
+    body { margin:0; font-family: Arial, sans-serif; background:#0a0a0a; color:white; text-align:center; }
+    header { padding:50px 20px; background:linear-gradient(135deg,#0a0a0a,#1a1a40); }
+    h1 { font-size:3em; color:#00f0ff; margin:0; }
+    h2 { color:#ff00cc; margin:5px 0; }
+    p { color:#ccc; margin:10px 0 30px; }
+    .galeria { display:grid; grid-template-columns:repeat(auto-fit,minmax(200px,1fr)); gap:10px; padding:20px; }
+    .galeria img { width:100%; border-radius:10px; }
+    .musica { padding:40px 20px; background:#111; }
+    audio { width:100%; max-width:400px; margin:10px auto; display:block; }
+    .contacto { padding:40px 20px; }
+    .contacto a { display:inline-block; margin:10px; padding:10px 20px; border-radius:25px; color:white; text-decoration:none; font-weight:bold; }
+    .whatsapp { background:#25d366; }
+    .instagram { background:#e1306c; }
+    .email { background:#0072c6; }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>advanceddjs</h1>
+  <h2>electro - dance - pop</h2>
+  <p>La música que enciende tu fiesta</p>
+</header>
+
+<section class="galeria">
+  <img src="img/sample1.jpg" alt="Foto DJ">
+  <img src="img/sample2.jpg" alt="Evento">
+  <img src="img/sample3.jpg" alt="Luces">
+</section>
+
+<section class="musica">
+  <h2>🎶 Playlist</h2>
+  <p>Probando los controles nativos para confirmar audio.</p>
+  <audio controls>
+    <source src="musica/tema1.mp3" type="audio/mpeg">
+    Tu navegador no soporta audio.
+  </audio>
+  <audio controls>
+    <source src="musica/tema2.mp3" type="audio/mpeg">
+  </audio>
+  <audio controls>
+    <source src="musica/tema3.mp3" type="audio/mpeg">
+  </audio>
+</section>
+
+<section class="contacto">
+  <h2>Contacto</h2>
+  <a href="https://wa.me/543584871451" class="whatsapp">WhatsApp</a>
+  <a href="https://instagram.com/advanceddjs" class="instagram">Instagram</a>
+  <a href="mailto:avanzadodjs@gmail.com" class="email">Email</a>
+</section>
+
+</body>
+</html>
